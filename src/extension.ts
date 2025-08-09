@@ -3,7 +3,7 @@ import MarkdownIt from 'markdown-it';
 
 type ReviewArgs = { code?: string; range?: vscode.Range };
 
-const MODEL = 'llama3:latest';
+const MODEL = 'llama3:latestgit reset';
 const OLLAMA_URL = 'http://127.0.0.1:11435/api/generate';
 const MAX_CHARS = 6000;
 const HOVER_CMD = 'revu.startReviewFromHover';

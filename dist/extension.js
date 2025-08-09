@@ -5445,7 +5445,7 @@ MarkdownIt.prototype.renderInline = function(src, env2) {
 var lib_default = MarkdownIt;
 
 // src/extension.ts
-var MODEL = "llama3:latest";
+var MODEL = "llama3:latestgit reset";
 var OLLAMA_URL = "http://127.0.0.1:11435/api/generate";
 var MAX_CHARS = 6e3;
 var HOVER_CMD = "revu.startReviewFromHover";
